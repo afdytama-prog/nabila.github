@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fdf6ee;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.foto img {
+    width: 180px;
+    border-radius: 20px;
+}
+
+.intro h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.intro p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    font-size: 14px;
+}
+
+/* SECTION */
+section {
+    margin-bottom: 35px;
+}
+
+.title {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.edu {
+    background: #c7b9ff;
+}
+
+.skill {
+    background: #c6ffb3;
+}
+
+.soft {
+    background: #ffc4dd;
+}
+
+.exp {
+    background: #b3e5ff;
+}
+
+/* LIST */
+ul li {
+    margin-bottom: 10px;
+    list-style: none;
+}
+
+/* SKILLS */
+.badge span {
+    display: inline-block;
+    background: #fff;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 5px;
+    font-size: 14px;
+}
+
+/* SOFTWARE */
+.software {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.software div {
+    background: #fff;
+    padding: 15px 20px;
+    border-radius: 15px;
+    font-weight: bold;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+    }
+}
